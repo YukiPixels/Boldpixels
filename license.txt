@@ -2,11 +2,12 @@
                   BOLDPIXELS FREE FONT
                Created by Yūki (@yukipixels)
 ===========================================================
-Last update: 26/02/2026 (2026-02-26)
+Version: 1.8
+Last update: 21/12/2026 (2026-12-21)
 
 LICENSE INFORMATION
 -------------------
-This font is licensed under the Creative Commons 
+This font is licensed under the Creative Commons
 Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 https://creativecommons.org/licenses/by-sa/4.0/
 
@@ -19,12 +20,14 @@ Adapt: Remix, transform, and build upon the material for any purpose, even comme
 
 ⚠️ Under the following terms:
 
-Attribution: You must give appropriate credit (mention "BoldPixels by YukiPixels"), provide a link to the license, and indicate if changes were made.
+Attribution: You must give appropriate credit (mention "BoldPixels by Yūki (@yukipixels)"), provide a link to the license, and indicate if changes were made.
 ShareAlike: If you remix, transform, or build upon the font itself, you must distribute your contributions under the same license as the original.
+
+Note: Using this font in a game or artwork does not require your entire project to be licensed under CC BY-SA. Only modifications to the font files themselves are affected.
 
 --- LINKS & SUPPORT ---
 
-Itch.io:  https://yukipixels.itch.io/pixel-art-icons
+Itch.io:  https://yukipixels.itch.io/boldpixels
 Website:  https://yukipixels.itch.io
 Socials:  https://linktr.ee/yukipixels
 Email:    yukipixels@gmail.com
